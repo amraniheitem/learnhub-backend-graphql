@@ -1,0 +1,73 @@
+{
+  
+  "name": "course",
+  
+  "version": "1.0.0",
+  
+  "description": "",
+  
+  "license": "ISC",
+  
+  "author": "",
+  
+  "type": "commonjs",
+  
+  "main": "index.js",
+  
+  "scripts": {
+  
+    
+  "test": "echo \"Error: no test specified\" && exit 1"
+  
+  },
+  
+  "dependencies": {
+  
+    
+  "@apollo/server": "^5.0.0",
+  
+    
+  "@graphql-tools/schema": "^9.0.19",
+  
+    
+  "apollo-server-express": "^3.12.1",
+  
+    
+  "bcryptjs": "^2.4.3",
+  
+    
+  "cors": "^2.8.5",
+  
+    
+  "dotenv": "^16.6.1",
+  
+    
+  "express": "^4.18.2",
+  
+    
+  "graphql": "^16.11.0",
+  
+    
+  "graphql-middleware": "^6.1.34",
+  
+    
+  "graphql-shield": "^7.6.5",
+  
+    
+  "helmet": "^7.1.0",
+  
+    
+  "jsonwebtoken": "^9.0.2",
+  
+    
+  "mongoose": "^7.8.7"
+  
+  },
+  
+  "devDependencies": {
+  
+    
+  "nodemon": "^3.0.1"
+  
+  }
+}
